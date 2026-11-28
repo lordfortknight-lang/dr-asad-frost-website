@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "lint": "eslint app/layout.tsx app/page.tsx components/personal-site.tsx components/site-menu.tsx components/warped-card-list.tsx components/paper-particles.tsx components/custom-cursor.tsx data/site.ts",
     "start": "next start"
   },
   "dependencies": {
@@ -35,6 +36,8 @@
     "@types/node": "^24",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "16.4.3",
     "postcss": "^8.5",
     "tailwindcss": "^4.3.3",
     "typescript": "5.7.3"
